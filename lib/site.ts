@@ -5,6 +5,8 @@ export const site = {
   email: "info@toobeauty.it",
   phoneDisplay: "351 601 2071",
   phoneTel: "+393516012071",
+  phoneAltDisplay: "351 9962778",
+  phoneAltTel: "+393519962778",
   whatsappUrl:
     "https://wa.me/393516012071?text=" +
     encodeURIComponent(
@@ -12,8 +14,8 @@ export const site = {
     ),
   hq: {
     label: "Sede operativa",
-    address: "Via San Rocco, 7",
-    city: "25032 Chiari (BS)",
+    address: "Via Monsignor Zeno Piccinelli, 4/n",
+    city: "Palazzolo sull'Oglio (BS)",
   },
   legal: {
     label: "Sede legale",

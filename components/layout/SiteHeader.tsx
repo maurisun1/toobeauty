@@ -3,7 +3,6 @@ import { site } from "@/lib/site";
 
 const links = [
   { href: "#azienda", label: "Azienda" },
-  { href: "#tecnologie", label: "Tecnologie" },
   { href: "#formule", label: "Formule" },
   { href: "#contatti", label: "Contatti" },
 ];

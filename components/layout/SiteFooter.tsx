@@ -42,6 +42,10 @@ export function SiteFooter() {
             <a href={`tel:${site.phoneTel}`} className="hover:text-white">
               {site.phoneDisplay}
             </a>
+            <br />
+            <a href={`tel:${site.phoneAltTel}`} className="hover:text-white">
+              {site.phoneAltDisplay}
+            </a>
           </p>
         </div>
       </div>
