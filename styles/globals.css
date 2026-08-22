@@ -1,15 +1,29 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f6f0e8;
-  --foreground: #2a241f;
+  --background: #faf8f4;
+  --foreground: #1a1714;
+  --gold: #e8941a;
+  --gold-deep: #c97810;
+  --ink: #1a1714;
+  --muted: #5f574e;
+  --line: #e6ddd0;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-gold: var(--gold);
+  --color-gold-deep: var(--gold-deep);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
   --font-display: var(--font-cormorant);
   --font-sans: var(--font-outfit);
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -17,4 +31,9 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #f3d7a4;
+  color: #1a1714;
 }

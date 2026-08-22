@@ -4,23 +4,23 @@ import "@/styles/globals.css";
 
 const display = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  weight: ["400", "500", "600", "700"],
   variable: "--font-cormorant",
 });
 
 const sans = Outfit({
   subsets: ["latin"],
-  weight: ["300", "400", "500"],
+  weight: ["300", "400", "500", "600"],
   variable: "--font-outfit",
 });
 
 export const metadata: Metadata = {
-  title: "Toobeauty — Sito in manutenzione",
+  title: "Toobeauty — Tecnologie estetiche professionali",
   description:
-    "Toobeauty è temporaneamente in manutenzione. Torneremo online a breve.",
+    "Toobeauty by B2Beauty srl: vendita e noleggio di macchinari per estetica avanzata. Laser, radiofrequenza, body e viso. Beauty Technology & Innovation.",
   robots: {
-    index: false,
-    follow: false,
+    index: true,
+    follow: true,
   },
 };
 
@@ -31,7 +31,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="it" className={`${display.variable} ${sans.variable}`}>
-      <body>{children}</body>
+      <body className="font-sans antialiased">{children}</body>
     </html>
   );
 }
